@@ -138,7 +138,7 @@ function HardwareLabels({ explodeT }) {
   )
 }
 
-export default function XRMind({ exploded }) {
+export default function XRMind({ exploded, tapped, onTapHandled }) {
   const explodeTRef = useRef(0)
   const [explodeT, setExplodeT] = useState(0)
 
