@@ -144,7 +144,7 @@ export default function XRMind({ exploded }) {
 
   useFrame((_, delta) => {
     const target = exploded ? 1 : 0
-    explodeTRef.current = lerp(explodeTRef.current, target, delta * 1.8)
+    explodeTRef.current = THREE.MathUtils.damp(explodeTRef.current, target, 1.8, delta)
     setExplodeT(explodeTRef.current)
   })
 
