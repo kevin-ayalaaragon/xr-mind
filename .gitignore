@@ -24,3 +24,8 @@ dist-ssr
 *.sw?
 
 .vercel
+
+# Environment files (secrets); keep the example
+.env
+.env.*
+!.env.example
